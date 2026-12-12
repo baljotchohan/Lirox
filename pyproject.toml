@@ -9,7 +9,7 @@ description = "Intelligence as an Operating System. Terminal-first autonomous pe
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
-authors = [{name = "Baljot Singh"}]
+authors = [{name = "Baljot Singh Chohan"}]
 keywords = ["ai", "agent", "cli", "autonomous", "llm", "personal-ai", "terminal"]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -39,9 +39,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/baljotsingh/lirox"
-Repository = "https://github.com/baljotsingh/lirox"
-Issues = "https://github.com/baljotsingh/lirox/issues"
+Homepage = "https://github.com/baljotchohan/Lirox"
+Repository = "https://github.com/baljotchohan/Lirox"
+Issues = "https://github.com/baljotchohan/Lirox/issues"
 
 [project.optional-dependencies]
 gemini = ["google-genai>=0.3.0"]

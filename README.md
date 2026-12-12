@@ -7,24 +7,15 @@ __A Terminal-First, Autonomous Reasoning Engine & Personal AI Assistant__
 [![Version](https://img.shields.io/badge/version-1.1.0-blue.svg?style=for-the-badge)](https://github.com/baljotchohan/Lirox)
 [![Python](https://img.shields.io/badge/python-3.9+-yellow.svg?style=for-the-badge)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge)](LICENSE)
-[![Status](https://img.shields.io/badge/status-production--stable-success.svg?style=for-the-badge)]()
+[![Status](https://img.shields.io/badge/status-production--stable-success.svg?style=for-the-badge)](https://github.com/baljotchohan/Lirox/releases)
+[![GitHub Stars](https://img.shields.io/github/stars/baljotchohan/Lirox?style=for-the-badge&color=38bdf8)](https://github.com/baljotchohan/Lirox/stargazers)
+[![Discussions](https://img.shields.io/github/discussions/baljotchohan/Lirox?style=for-the-badge&color=67e8f9)](https://github.com/baljotchohan/Lirox/discussions)
 
 _Lirox is more than a chatbot. It is a local reasoning layer that connects multi-provider LLMs directly to your file system, shell, and internet. It learns who you are, remembers your preferences, and executes complex tasks autonomously._
 
-[Features](#-key-capabilities) • [Installation](#-getting-started) • [Commands](#-command-encyclopedia) • [Architecture](#-core-architecture) • [Security](#-safety--security)
+[Features](#-key-capabilities) • [Installation](#-getting-started) • [Commands](#-command-encyclopedia) • [Architecture](#-core-architecture) • [Security](#-safety--security) • [Discussions](https://github.com/baljotchohan/Lirox/discussions)
 
 </div>
-
-### Codebase Overview
-This repository contains the core code for my AI advisor persona.
-
-### Features
-🔹 Strategic advice generator
-🔹 Document generation engine
-🔹 Tool usage guidance
-
-### Installation Instructions
-See the [Getting Started](#-getting-started) section below for installation steps.
 
 ---
 
